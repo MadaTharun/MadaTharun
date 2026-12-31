@@ -1,11 +1,8 @@
-<h1 align="center">👋 Hi, I’m Tharun Mada</h1>
-<h3 align="center">Full-Stack Developer · Android Developer · Automation &amp; Generative AI</h3>
+# 👋 Hi, I’m Tharun Mada
 
-<div align="center">
+### Full-Stack Web Developer | Android Developer | Python Automation & Web Scraping | Generative AI & MCP
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-954928?style=for-the-badge&logo=vercel&logoColor=white)](https://tharun-mada.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tharun-mada-b23238299/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-554882?style=for-the-badge)](https://tharun-mada.vercel.app/Tharun-Mada-Resume.pdf)
-
-</div>
 
 ## 👨‍💻 About me
 
